@@ -72,16 +72,3 @@ In this layout the button drawn on the left is on GPIO0, so it acts as the **rig
 | `FACE_GIRLY` | `0` = boy face, `1` = girly face |
 | `LINK_MODE` | `LINK_WIFI` (faster) or `LINK_BLE` (slower, saves battery). Both keychains must use the same one |
 | `CHG_FROM_USB` | `1` = GPIO4 reads the USB divider, `0` = GPIO4 reads the TP4056 red LED pad |
-
-## Repository structure
-
-```
-e-keychain/
-├── firmware/e_keychain/     Arduino sketch
-├── simulation/              Velxio / Wokwi project files
-└── docs/
-    ├── HARDWARE.md          Parts, pinout, power and battery sensing
-    ├── USER_GUIDE.md        Buttons, menu, games, dashboard, serial commands
-    ├── schematic.svg/.png   Circuit schematic
-    └── images/              Screenshots and demo animation
-```
