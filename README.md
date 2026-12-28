@@ -5,7 +5,7 @@
 ![Display](https://img.shields.io/badge/display-SSD1306%20128x64-1f5fa8)
 [![Simulation](https://img.shields.io/badge/simulation-Velxio-0a6b3d)](https://velxio.dev/eng_auto/testbadge-copy/)
 
-A pocket-sized companion with an animated face. Build two: they show heart eyes when they get close to each other and turn sad when they are separated.
+A pocket-sized companion with an animated face. If you build two: they show heart eyes when they get close to each other and turn sad when they are separated.
 
 ![Boy and girly faces reacting to another keychain](docs/images/demo.gif)
 
