@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "author": "Velxio",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-velxio-aitewinrobot-esp32c3-supermini",
+      "id": "aitewinrobot-esp32c3-supermini",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-ssd1306-i2c-4pin",
+      "id": "ssd1306_i2c_4pin_1792587856106_bvrxczw6h",
+      "top": 182,
+      "left": 405,
+      "attrs": {
+        "i2cAddress": "0x3c"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "pushbutton_1796861154695_imsu0y6ef",
+      "top": 400,
+      "left": 218,
+      "attrs": {
+        "color": "red",
+        "pressed": false,
+        "label": "",
+        "xray": false
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "pushbutton_1796861161217_wkjongtac",
+      "top": 401,
+      "left": 352,
+      "attrs": {
+        "color": "red",
+        "pressed": false,
+        "label": "",
+        "xray": false
+      }
+    },
+    {
+      "type": "wokwi-junction",
+      "id": "junction_39b56eb7-ade5-4bbf-84b7-9cd6a2b9ec27",
+      "top": 342,
+      "left": 295,
+      "attrs": {
+        "color": "#22c55e"
+      }
+    },
+    {
+      "type": "wokwi-pro-battery-18650",
+      "id": "pro_battery_18650_1797865618134_u0m0bgcs4",
+      "top": 257,
+      "left": -127,
+      "attrs": {
+        "voltage": 3.7,
+        "resistance": 0.05
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "resistor_1797865687540_4hw8hl1zz",
+      "top": 334,
+      "left": -32,
+      "rotate": 90,
+      "attrs": {
+        "value": "10000",
+        "power": "0.25"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "resistor_1797865747408_i23efj5ak",
+      "top": 228,
+      "left": -34,
+      "rotate": 90,
+      "attrs": {
+        "value": "10000",
+        "power": "0.25"
+      }
+    },
+    {
+      "type": "wokwi-junction",
+      "id": "junction_cf56009e-668a-40be-8a7e-4d0abb53c8cb",
+      "top": 260,
+      "left": 29,
+      "attrs": {
+        "color": "#22c55e",
+        "state": false,
+        "value": false
+      }
+    }
+  ],
+  "connections": [
+    [
+      "aitewinrobot-esp32c3-supermini:8",
+      "ssd1306_i2c_4pin_1792587856106_bvrxczw6h:SDA",
+      "#22c55e",
+      []
+    ],
+    [
+      "aitewinrobot-esp32c3-supermini:9",
+      "ssd1306_i2c_4pin_1792587856106_bvrxczw6h:SCL",
+      "#22c55e",
+      []
+    ],
+    [
+      "aitewinrobot-esp32c3-supermini:3V3",
+      "ssd1306_i2c_4pin_1792587856106_bvrxczw6h:VCC",
+      "#cc0000",
+      []
+    ],
+    [
+      "aitewinrobot-esp32c3-supermini:GND",
+      "ssd1306_i2c_4pin_1792587856106_bvrxczw6h:GND",
+      "black",
+      []
+    ],
+    [
+      "pushbutton_1796861161217_wkjongtac:1.l",
+      "junction_39b56eb7-ade5-4bbf-84b7-9cd6a2b9ec27:J",
+      "#22c55e",
+      []
+    ],
+    [
+      "aitewinrobot-esp32c3-supermini:GND",
+      "junction_39b56eb7-ade5-4bbf-84b7-9cd6a2b9ec27:J",
+      "black",
+      []
+    ],
+    [
+      "pushbutton_1796861154695_imsu0y6ef:2.l",
+      "junction_39b56eb7-ade5-4bbf-84b7-9cd6a2b9ec27:J",
+      "#22c55e",
+      []
+    ],
+    [
+      "pushbutton_1796861154695_imsu0y6ef:1.l",
+      "aitewinrobot-esp32c3-supermini:0",
+      "#22c55e",
+      []
+    ],
+    [
+      "pushbutton_1796861161217_wkjongtac:2.l",
+      "aitewinrobot-esp32c3-supermini:1",
+      "#22c55e",
+      []
+    ],
+    [
+      "pro_battery_18650_1797865618134_u0m0bgcs4:−",
+      "aitewinrobot-esp32c3-supermini:GND",
+      "black",
+      []
+    ],
+    [
+      "pro_battery_18650_1797865618134_u0m0bgcs4:+",
+      "resistor_1797865687540_4hw8hl1zz:2",
+      "#cc0000",
+      []
+    ],
+    [
+      "resistor_1797865687540_4hw8hl1zz:1",
+      "junction_cf56009e-668a-40be-8a7e-4d0abb53c8cb:J",
+      "#22c55e",
+      []
+    ],
+    [
+      "junction_cf56009e-668a-40be-8a7e-4d0abb53c8cb:J",
+      "aitewinrobot-esp32c3-supermini:3",
+      "#22c55e",
+      []
+    ],
+    [
+      "resistor_1797865747408_i23efj5ak:2",
+      "junction_cf56009e-668a-40be-8a7e-4d0abb53c8cb:J",
+      "#22c55e",
+      []
+    ],
+    [
+      "resistor_1797865747408_i23efj5ak:1",
+      "aitewinrobot-esp32c3-supermini:GND",
+      "black",
+      []
+    ],
+    [
+      "aitewinrobot-esp32c3-supermini:5V",
+      "pro_battery_18650_1797865618134_u0m0bgcs4:+",
+      "#cc0000",
+      []
+    ]
+  ]
+}
