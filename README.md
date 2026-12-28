@@ -9,7 +9,7 @@ A pocket-sized companion with an animated face. Build two: they show heart eyes 
 
 ![Boy and girly faces reacting to another keychain](docs/images/demo.gif)
 
-**[Try it in the browser on Velxio](https://velxio.dev/eng_auto/testbadge-copy/)**{:target="_blank"} · [Hardware](docs/HARDWARE.md) · [User guide](docs/USER_GUIDE.md) · [Schematic](docs/schematic.svg)
+**[Try it in the browser on Velxio](https://velxio.dev/eng_auto/testbadge-copy/)** · [Hardware](docs/HARDWARE.md) · [User guide](docs/USER_GUIDE.md) · [Schematic](docs/schematic.svg)
 
 ## Features
 
